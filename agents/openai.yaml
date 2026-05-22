@@ -1,0 +1,7 @@
+interface:
+  display_name: "toyota-5-whys-analysis"
+  short_description: "人を責めず、事実ベースで真因と再発防止策まで掘り下げる5 Whys分析スキル。"
+  default_prompt: "Use $toyota-5-whys-analysis to analyze the problem, expected state, actual state, and known facts, then separate facts, hypotheses, unknowns, why chain, true cause, backward verification, immediate countermeasures, permanent countermeasures, and horizontal deployment."
+
+policy:
+  allow_implicit_invocation: true
